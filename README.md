@@ -19,6 +19,12 @@ It's the kind of check I run by hand during access reviews and fleet clean-ups, 
 - **Secrets:** read from environment variables, never stored in code. Error messages never echo the client secret (there's a test for this).
 - **Least privilege:** the app registration only needs read-only application permissions (see below).
 
+## Requirements
+
+- PowerShell 7.2 or later (Windows, macOS or Linux)
+- A test or developer Microsoft Entra ID tenant with an app registration (see Setup)
+- Pester 5.5+ and PSScriptAnalyzer only for development (`./build.ps1 -InstallDependencies` installs them)
+
 ## Setup
 
 1. In your test tenant, create an **app registration**. Add these **application** permissions and grant admin consent:
