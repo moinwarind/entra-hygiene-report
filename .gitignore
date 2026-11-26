@@ -1,0 +1,7 @@
+testResults.xml
+coverage.xml
+*.csv
+*.json
+!*.example.json
+.env
+.DS_Store
